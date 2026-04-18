@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Animation</title>
+    <style>
+        html, body {
+            min-height: 100%;
+            margin: 0;
+            overflow: hidden;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            color: grey;
+            background-color: rgb(20, 20, 20);
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+        }
+
+        .container {
+            display: inline-block;
+            margin: 0;
+        }
+
+        .text {
+            overflow: hidden;
+            font-size: 1.6rem;
+            font-weight: 700;
+            border-right: 0.15em solid orangered;
+            white-space: nowrap;
+            animation: typing 4s steps(60, end) 1 normal both, blink-caret 100s step-end infinite;
+            width: fit-content; /* Ensures proper width for animation */
+        }
+
+        @keyframes typing {
+            from {
+                width: 0;
+            }
+            to {
+                width: 100%;
+            }
+        }
+
+        @keyframes blink-caret {
+            from, to {
+                border-color: transparent;
+            }
+            50% {
+                border-color: orangered;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="text">
+            
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+<div class="col-md-4">
+    <div class="a">
+      <img src="Images/scram-411-listing.avif" class="rounded float-left img-fluid" alt="...">
+      <div class="b">
+        <!-- <button style="width: 120px; height: 40px; background-color: red; color: whitesmoke;" class="btn-lg">Explore</button>
+        <button style="height: 40px;">Book a test ride</button> -->
+        <button type="button" class="btn btn-danger btn-lg" style="margin-left: 10px; margin-top: 10px;">Explore ></button>
+        <button type="button" class="btn btn-secondary btn-lg" style="margin-left: 20px; margin-top: 10px;">Book A Test Ride</button>
+      </div>
+    </div>
+   </div>

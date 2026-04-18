@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1px">
+        <tr>
+            <td>Date</td>
+            <td>Temparature</td>
+            <td>Weather Condition</td>
+        </tr>
+        <tr>
+            <td id="one"></td>
+            <td id="two"></td>
+            <td id="three"></td>
+        </tr>
+    </table>
+    <script>
+        var Obj=new Date()
+       let mon=Obj.getMonth()+1
+       let f=Obj.getFullYear()
+       let a=Obj.getDay()  
+     document.getElementById('one').innerHTML=a+":"+mon+":"+f
+        let Temparature=prompt("enter temparature")
+        document.getElementById('two').innerHTML=Temparature
+        if(Temparature<=20){
+            document.getElementById('three').innerHTML="Weather is cool"
+        }
+        else if(Temparature>20 && Temparature<=40){
+            document.getElementById('three').innerHTML="Weather is hot"
+        }
+        else if(Temparature>40){
+            document.getElementById('three').innerHTML="Weather is extremely hot"
+        }
+    </script>
+</body>
+</html>

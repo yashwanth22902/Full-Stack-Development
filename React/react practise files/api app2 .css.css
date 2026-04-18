@@ -1,0 +1,13 @@
+h3:hover{
+    box-shadow: 5px 5px 10px 3px silver;
+    cursor: pointer;
+    background-color: whitesmoke;
+}
+.card:hover{
+    box-shadow: 5px 5px 10px 3px silver;
+    cursor: pointer;
+    background-color:honeydew;
+    transition: transform 0.2s ease ;
+    transform: translateY(-5px);
+
+}

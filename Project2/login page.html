@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Enfield Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* styles.css */
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-image: url(Images/gma-landing.avif);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        .container {
+            display: grid;
+            place-items: center;
+            height: 80vh;
+            width: 90vw;
+            max-width: 1200px;
+            perspective: 1500px;
+        }
+
+        .card {
+            position: relative;
+            width: 400px;
+            height: 300px;
+            transform-style: preserve-3d;
+            transform: rotateY(0deg);
+            transition: transform 0.8s;
+        }
+
+        .card:hover {
+            transform: rotateY(180deg);
+        }
+
+        .card-face {
+            position: absolute;
+            width: 100%;
+            height: 130%;
+            backface-visibility: hidden;
+
+        }
+
+        .card-front {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: #333;
+            color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .card-front .branding img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .card-front .background-images {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            overflow: hidden;
+        }
+
+        .card-front .background-images img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            animation: slide 20s infinite alternate;
+        }
+
+        @keyframes slide {
+            0% {
+                transform: translateX(0);
+            }
+
+            50% {
+                transform: translateX(-50%);
+            }
+
+            100% {
+                transform: translateX(0);
+            }
+        }
+
+        .card-back {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: mintcream;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            transform: rotateY(180deg);
+            padding: 20px;
+            box-sizing: border-box;
+            background-image: url(Images/login2.avif);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        .login-form {
+            max-width: 360px;
+            width: 100%;
+        }
+
+        .login-form h1 {
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 32px;
+            text-align: center;
+        }
+
+        .login-form label {
+            display: block;
+            margin-bottom: 8px;
+            color: #666;
+        }
+
+        .login-form input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        .login-form input:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+
+        .login-form button {
+            width: 100%;
+            padding: 12px;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        .login-form button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Responsive Design */
+        /* @media (max-width: 768px) {
+    .container {
+        width: 100vw;
+        height: auto;
+        background-color: black;
+    }
+
+    .card {
+        width: 90vw;
+        height: auto;
+        background-color: brown;
+    }
+} */
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="card-face card-front">
+                <div class="branding">
+                    <!-- Placeholder for Royal Enfield branding image -->
+                    <img src="Images/icon4.avif" alt="Royal Enfield Logo" width="700px">
+                </div>
+                <div class="background-images">
+                    <!-- Placeholder for background image -->
+                    <!-- <img src="Images/himalayan.avif" alt="Background Image"> -->
+                </div>
+            </div>
+            <div class="card-face card-back">
+                <div class="login-form">
+                    <h1 style="color: whitesmoke; font-size: xx-large;">Login</h1>
+                    <!-- <img src="Images/user.jpg" alt=""  style="width: 50px; height: 50px;"> -->
+                    <!-- <form action="login.php">  -->
+                    <label for="username" id="uid" style="color: whitesmoke;">Username:</label>
+                    <input type="text" id="username" name="username" required>
+                    <label for="password" id="pwd" style="color: whitesmoke;">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                    <button type="submit" onclick="Demo()" style="height: 60px;">Login</button>
+                    <!-- </form>  -->
+                </div>
+            </div>
+        </div>
+        <script>
+            function Demo() {
+                let x = document.getElementById('username').value
+                let y = document.getElementById('password').value
+                if (x == '123' && y == '123') {
+                    window.location.href = "Index.html"
+                }
+                else {
+                    alert("Invalid Username or Invalid Password")
+                }
+            }
+        </script>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body id="two">
+   YASWANTH REDDY RAMIREDDY
+   <br>
+    <select  id="one" onchange="Demo()">
+        <option>select color</option>
+        <option value="red">red</option>
+        <option value="green">green</option>
+        <option value="blue">blue</option>
+    </select>
+    <img src="" id="txt">
+    <script>
+        function Demo(){
+            let u=document.getElementById('one').value 
+            document.getElementById('two').style.background=u
+            if(u=="red"){
+                document.getElementById('txt').src='a1.jpg'
+            }
+            
+            else if(u=="green"){
+                document.getElementById('txt').src='a2.jpg'
+            }
+            else if(u=="blue"){
+                document.getElementById('txt').src='a3.jpg'
+            }
+        }
+    </script>
+</body>
+</html>

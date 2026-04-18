@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <select name="" id="info" onchange="demo()">
+    <option>Apple</option>
+    <option>Banana</option>
+    <option>mango</option>
+   </select>
+   <img src="" alt="" id="p">
+   <script>
+    function demo(){
+        let data=document.getElementById('info').value 
+        if(data=="Apple"){
+            document.getElementById('p').src="apple.jpg"
+        }
+        else if(data=="Banana"){
+            document.getElementById('p').src="banana.jpg"
+        }
+        else if(data=="mango"){
+            document.getElementById('p').src="mango.jpg"
+        }
+    }
+   </script>
+</body>
+</html>
+

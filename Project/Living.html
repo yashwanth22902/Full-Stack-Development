@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+  <style>
+     body {
+      background-image: url(images/bg3.webp);
+      background-size: cover;
+    }
+    .yls {
+      position: relative;
+      top: -150px;
+
+      width: 40%;
+      color: black;
+      text-align: center;
+
+      overflow: hidden;
+      background-color: beige;
+      border: 1px solid black;
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+
+
+    .living {
+      padding: 10px;
+      font-size: 40px;
+      overflow: hidden;
+      color: crimson;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      background-color: whitesmoke;
+    }
+
+    .living1 {
+
+      padding: 10px;
+      font-size: 40px;
+      overflow: hidden;
+      color: crimson;
+      background-color: whitesmoke;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .living2 {
+      padding: 10px;
+      font-size: 40px;
+      overflow: hidden;
+      color: crimson;
+      background-color: whitesmoke;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    button {
+      padding: 5px;
+      font-size: larger;
+      border-radius: 10px;
+      background-color:green;
+      color: black;
+    }
+
+    a {
+      text-decoration: none;
+      color: whitesmoke;
+    }
+
+    .more {
+      color: blue;
+    }
+
+    #nav {
+      background-color: goldenrod;
+      color: yellow;
+    }
+
+   .one:hover{
+    transform: scale(0.9);
+   }
+   #nav{
+      background-color: darkcyan;
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-sucess text-dark" style="position: sticky;top: 1px;z-index: +1;" id="nav">
+    <div class="container-fluid">
+      <img src="images/f-logo7.jpg" class="img-fluid" style="width: 70px; height: 70px; border-radius: 10%;">
+      <a class="navbar-brand" href="Index.html" style="color: whitesmoke; font-size: 1rem;"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Home</b></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="About us.html" style="color: whitesmoke;"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">About Us</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Contact Us.html" style="color: whitesmoke;" ><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Contact Us</b></a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: whitesmoke;">
+              <b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Collections</b>
+            </a>
+            <ul class="dropdown-menu" style="background-color: violet; color: white;">
+              <li><a class="dropdown-item" href="Living.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Living</b></a></li>
+              <li><a class="dropdown-item" href="Dinningroom.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Dining</b></a></li>
+              <li><a class="dropdown-item" href="Bedroom.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Bedroom</b></a></li>
+              <li><a class="dropdown-item" href="Office.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Office</b></a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search Furniture" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Search</b></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- navbar ends -->
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-12">
+        <video src="living video.mp4" autoplay loop muted class="object-fit-fill w-100" style="height: 450px;"></video>
+        <h1 class="yls" style="font-family: Verdana, Geneva, Tahoma, sans-serif;"><b>Living Room Furniture</b></h1>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-12">
+        <h1 class="text-center text-dark p-3" style="font-family: Georgia, 'Times New Roman', Times, serif;"
+          id="living">LIVING</h1>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <p  class="text-center" style="font-family: Verdana, Geneva, Tahoma, sans-serif;">The Living collection may have been designed with
+          comfort in mind, but
+          that doesn’t mean compromising on elegance. <br> Sofas and armchairs combine with designer elements, vibrant
+          rugs coffee tables in stunning materials to bring the playful,<br> unconventional Fendi spirit to
+          your living... <br><a href=""><span style="color:firebrick;">More+</span></a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-12"><img src="DESKTOP_LIVING_ROOM_BANNER.jpg" class="img-fluid"></div>
+    </div>
+  </div>
+  <br>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <a href=""><img src="sofas.jpeg" class="img-fluid"></a>
+        <a href="">
+          <h3 class="living">Sofas</h3>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href=""><img src="chair.png" class="img-fluid"></a>
+        <a href="">
+          <h3 class="living1">Chairs</h3>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href=""> <img src="table2.jpg" class="img-fluid"></a>
+        <a href="">
+          <h3 class="living2">Tables</h3>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <div class="row">
+      <div class="col-md-12">
+        <h2 class="text-center  p-4 bg-light"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Looking for a specific fabric?</b></h2>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-4">
+        <img src="fabric.webp" class="img-fluid"> <br> <br>
+        <h3>Fabric</h3> <hr style="color: brown;">
+        <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Discover soft materials, handwoven textures,classic colors, and bold prints.</p>
+      </div>
+      <div class="col-md-4">
+        <img src="leather-update.webp" class="img-fluid"> <br> <br>
+        <h3> Leather</h3> <hr style="color: brown;">
+        <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Like the sophisticated leather look, our finely crafted leather furniture is here to stay.</p>
+      </div>
+      <div class="col-md-4">
+        <img src="polyester-2.webp" class="img-fluid"> <br> <br>
+        <h3>Polyster </h3> <hr style="color: brown;">
+        <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">A comfortable yet versatile upholstered exterior that’s easy-to-clean and easy-to-love.
+        </p>
+      </div>
+    </div>
+  </div>
+  <br>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-12"><img src="Living Offer.jpg" class="img-fluid"></div>
+    </div>
+  </div>
+  <br>
+  <!-- Sofa cum beds -->
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <h2>Sofa Cum Beds</h2>
+        <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;" >(480 products) <br>Sofa cum beds are the perfect addition to your home furniture for a variety of reasons.
+          Ideal for homes without a lot of space, sofa come beds can be utilised both as a sofa and a bed. From a purely
+          functional perspective, sofa cum beds offer multiple unique purposes beyond just being a regular sofa....<span
+            class="text-primary">More</span> <br>
+          <hr style="background-color: crimson;">
+        </p>
+      </div>
+      <div class="row">
+        <div class="col-md-4 p-2">
+          <div class="card">
+            <img class="one" src="Palermo_Sofa_Bed_Salsa_LP.png" class="card-img-top" id="yls">
+            <div class="card-body">
+              <p class="card-text">
+              <h5 class="text-center">
+                <p><b>Palermo 3 Seater Sofa Cum <br>Bed in Salsa Red Colour</b></p>
+              </h5>
+              <p class="text-center"><b>By Urban Lader <br><del style="color: red;">$46,699</del>-$28,109 |Emi From $1,346</b></p>
+              <center>
+                <button class="btn btn-success">Shop Now</button>
+              </center>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 p-2">
+          <div class="card">
+            <img class="one" src="sofaaa.jpg" class="card-img-top" id="yls">
+            <div class="card-body">
+              <p class="card-text">
+              <h5 class="text-center">
+                <p><b> Trissino Sofa<br> Cum Bed in Lapis Black Color</b></p>
+              </h5>
+              <p class="text-center"><b>By Urban Lader <br><del style="color: red;">$84,399</del>-$46,419 |Emi From $2,229</b></p>
+              <center>
+                <button class="btn btn-success">Shop Now</button>
+              </center>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 p-2">
+          <div class="card">
+            <img class="one" src="Kowloon_Sofa_Bed_Blue_LP.png" class="card-img-top" id="yls">
+            <div class="card-body">
+              <p class="card-text">
+              <h5 class="text-center">
+                <p><b>Kowloon Sectional Pull Out Sofa<br> Cum Bed in Lapis Blue Color</b></p>
+              </h5>
+              <p class="text-center"><b>By Urban Lader <br><del style="color: red;">$84,399</del>-$46,419 |Emi From $2,229</b></p>
+              <center>
+                <button class="btn btn-success">Shop Now</button>
+              </center>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Recliners -->
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <h2> All Recliners</h2>
+        <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">(220 products) <br>No one wants their homes to be unattractive or uncomfortable. The best piece of furniture
+          you can bring home is the recliner. The younger and cooler cousins of the ultra-comfortable sofa, recliner
+          sofas ooze luxury and comfort. From soft leather to plush fabrics, recliner chairs can compete ... <span
+            class="text-primary">More</span> <br>
+          <hr style="background-color: crimson;">
+        </p>
+      </div>
+      <div class="row">
+        <div class="col-md-4 p-2">
+          <div class="card">
+            <img class="one" src="1recliner.jpg" class="card-img-top" id="yls">
+            <div class="card-body">
+              <p class="card-text">
+              <h5 class="text-center">
+                <p><b>Flix Leather One Seater Motorized<br>Recliner In Red Colour</b></p>
+              </h5>
+              <p class="text-center"><b>By Recliners India<br><del style="color: red;">$165,000</del>-$1,17,150 |Emi From $5,625</b></p>
+              <center>
+                <button class="btn btn-success">Shop Now</button>
+              </center>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 p-2">
+          <div class="card">
+            <img class="one" src="2seater.jpg" class="card-img-top" id="yls">
+            <div class="card-body">
+              <p class="card-text">
+              <h5 class="text-center">
+                <p><b>Wenson Faux Lather Two Seater Recliner In Grey Colour</b></p>
+              </h5>
+              <p class="text-center"><b>By Lezino<br><del style="color: red;">$98,000</del>$71,540 |Emi From $3,435</b></p>
+              <center>
+                <button class="btn btn-success">Shop Now</button>
+              </center>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 p-2">
+          <div class="card">
+            <img class="one" src="3seater.jpg" class="card-img-top" id="yls">
+            <div class="card-body">
+              <p class="card-text">
+              <h5 class="text-center">
+                <p><b>Vista leather Three Seater Manual <br>Recliner In Brown Color</b></p>
+              </h5>
+              <p class="text-center">By Evok<br><del style="color: red;">$157,475</del>$40,943 |Emi From $1,966</p>
+              <center>
+                <button class="btn btn-success">Shop Now</button>
+              </center>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Tables -->
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <h2>Tables</h2>
+        <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">(220 products) <br style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Design your own unique living space with an elegant table that will provide both aesthetic
+          and functional value. A well-crafted table design such as a round table can enhance and uplift your room’s
+          décor ambience by creating a dedicated space for your knick-knacks or souvenirs....<span
+            class="text-primary">More</span> <br>
+          <hr style="background-color: crimson;">
+        </p>
+      </div>
+      <div class="row">
+        <div class="col-md-4 p-2">
+          <div class="card">
+            <img class="one"  src="2table.png" class="card-img-top" id="yls">
+            <div class="card-body">
+              <p class="card-text">
+              <h5 class="text-center">
+                <p><b>Zephyr Rectangular solid wood coffee Table in Teak Finish</b></p>
+              </h5>
+              <p class="text-center"><b>By UrbanLader<br><del style="color: red;">$21,699</del>-$17,359 |Emi From $834</b></p>
+              <center>
+                <button class="btn btn-success">Shop Now</button>
+              </center>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 p-2">
+          <div class="card">
+            <img class="one" src="3table.png" class="card-img-top" id="yls">
+            <div class="card-body">
+              <p class="card-text">
+              <h5 class="text-center">
+                <p><b>Cayman Round Sheesham Wood And Tempered Glass Coffe Table</b></p>
+              </h5>
+              <p class="text-center"><b>By Lezino<br><del style="color: red;">$98,000</del>$71,540 |Emi From $3,435</b></p>
+              <center>
+                <button class="btn btn-success">Shop Now</button>
+              </center>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 p-2">
+          <div class="card">
+            <img class="one" src="4table.jpg" class="card-img-top" id="yls">
+            <div class="card-body">
+              <p class="card-text">
+              <h5 class="text-center">
+                <p><b>Montreal Square Solid Wood Coffee Table In Walnut Finish</b></p>
+              </h5>
+              <p class="text-center"><b>By Ikinya<br><del style="color: red;">$14,284</del>$9,713 |Emi From $467</b></p>
+              <center>
+                <button class="btn btn-success">Shop Now</button>
+              </center>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br>
+  <!-- Footer -->
+  <div class="container-fluid">
+    <div class="row bg-danger rounded-3">
+      <div class="col-md-2"><a href="#"><b>Pay My Bill</b></a></div>
+      <div class="col-md-2"><a href="#"><b>Customer <br>Service</b></a></div>
+      <div class="col-md-2"><a href="#"><b>Sales</b></a></div>
+      <div class="col-md-2"><a href="#"><b>Financing</b></a></div>
+      <div class="col-md-2"><a href="#"><b>FAQ</b></a></div>
+      <div class="col-md-2"><a href="#"><b>Subscriptions</b></a></div>
+    </div>
+  </div>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-3 bg-light">
+        <b class="text-success">Shop</b> <br>
+        <a href="" class="text-dark">
+          <p>Living Rooms</p>
+        </a>
+        <a href="" class="text-dark">
+          <p>Dining Rooms</p>
+        </a>
+        <a href="" class="text-dark">
+          <p>Bedroom Rooms</p>
+        </a>
+        <a href="" class="text-dark">
+          <p>Kitchen Rooms</p>
+        </a>
+        <a href="" class="text-dark">Office</a>
+      </div>
+      <div class="col-md-3 bg-light">
+        <b class="text-success">Resources</b> <br>
+        <a href="" class="text-dark">
+          <p>Sales&Promotions</p>
+        </a>
+        <a href="" class="text-dark">
+          <p>Subscription</p>
+        </a>
+        <a href="" class="text-dark">
+          <p>Financing</p>
+        </a>
+        <a href="" class="text-dark">
+          <p>Return Policy</p>
+        </a>
+        <a href="" class="text-dark">Company History</a>
+      </div>
+      <div class="col-md-3 bg-light">
+        <b class="text-success">Our Sites</b> <br>
+        <i class="fa-brands fa-facebook"></i> <i class="fa-brands fa-square-instagram"></i> <i
+          class="fa-brands fa-pinterest"></i> <i class="fa-brands fa-youtube"></i>
+        <br>
+        <a href="" class="text-dark">Denver Mattress</a> <br>
+        <a href="" class="text-dark">Denver Mattress</a> <br>
+        <a href="" class="text-dark">Hotel Mattress</a> <br>
+        <a href="" class="text-dark">Blog</a>
+      </div>
+      <div class="col-md-3  bg-light">
+        <b class="text-success">Need Financing</b> <br>
+        5 Years No interest on purchases of $1,499 or more made with your Furniture Row® Credit Card through 6/27/24 1.
+        Equal monthly payments required for 60 months. No Down Payment except amount equal to sales tax and delivery on
+        another payment type. Long term financing applicable to full retail price items only.
+        <br>
+        <button class="btn btn-danger rounded-5">See If You Prequalify</button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

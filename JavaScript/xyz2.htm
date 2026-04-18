@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="phone number">
+    <br> <br>
+    <button onclick="demo()">Submit</button>
+    <script>
+        function demo(){
+            let x=document.getElementById("phone number").value
+            let len=x.length
+            if(isNaN(x)){
+                alert("phone number should be a number")
+            }
+            else if(len!=10){
+                alert("phonenumber should be in 10 digits")
+            }
+           else{
+            alert("your phone number is"+x)
+           }
+        }
+    </script>
+</body>
+</html>

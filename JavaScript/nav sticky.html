@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+ body {
+    min-height: 100vh;
+  
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  nav {
+    position: sticky;
+    top: 0;
+  }
+  ul {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    padding: 20px;
+    background: #fff;
+  }
+  li {
+    list-style: none;
+    margin-right: 20px;
+    font-size: 25px;
+    font-weight: bold;
+  }
+  li a {
+    text-decoration: none;
+    color: #1ac;
+    transition: all 2s;
+  }
+  section {
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    font-size: 50px;
+    font-weight: bold;
+    background: #eee;
+  }
+    </style>
+</head>
+<body>
+    <nav>
+      <ul>
+        <li><a href="#first">First</a></li>
+        <li><a href="#second">Second</a></li>
+        <li><a href="#third">Third</a></li>
+      </ul>
+    </nav>
+    <section id="first">HOME</section>
+    <section id="second">ABOUT US</section>
+    <section id="third">CONTACT US</section>
+</body>
+</html>

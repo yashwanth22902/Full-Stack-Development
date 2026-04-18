@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1px">
+        <tr>
+            <td>Authorised</td>
+            <td>Unauthorised</td>
+        </tr>
+        <tr>
+            <td id="a"></td>
+            <td id="b"></td>
+        </tr>
+    </table>
+    <script>
+      let uid=prompt("Enter uid")
+      let pw=prompt("enter pw")
+      if(uid=="Mouritech" &&pw=="madapur"){
+        document.getElementById('a').innerHTML="Authorised User"
+      }
+      else{
+        document.getElementById('b').innerHTML="unauthorised user"
+      }
+    </script>
+</body>
+</html>

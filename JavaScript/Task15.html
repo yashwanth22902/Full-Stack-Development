@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    h1{
+        background-color:violet;
+        color: floralwhite;
+    }
+    h1:hover{
+        background-color: aqua;
+        color: black;
+        cursor: pointer;
+    }
+   </style>
+</head>
+<body>
+     <h1 id="one"></h1>
+   <script>
+    let name=prompt('enetr  first name')
+    let names=prompt("enter last name")
+    let emp=['yaswanth','reddy','ramireddy']
+    let str  = emp.push(name,names)
+    document.getElementById('one').innerHTML=emp
+    // document.write(emp)
+   </script>
+</body>
+</html>

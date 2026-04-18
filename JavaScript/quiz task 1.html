@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var questions=[
+            {
+                prompt:"what colors are apples?\n(a)Red \n(b)Green \n(c)Blue",
+                answer:'a'
+            },
+            {
+                prompt:"what colors are bananas?\n(a)blue \n(b)Green \n(c)yellow",
+                answer:'c'
+            },
+            {
+                prompt:"what colors are strauberrys?\n(a)yellow \n(b)red \n(c)Blue",
+                answer:'b'
+            }
+        ];
+        var score=0
+        alert(questions.length)
+        for(var i=0;i <questions.length;i++){
+            var response=prompt(questions[i].prompt)
+            if(response==questions[i].answer){
+                score++
+                alert('correct answer')
+            }
+            else{
+                alert('wronggg answer')
+            }
+        }
+        alert("you got"+score+"/"+questions.length)
+    </script>
+</body>
+</html>

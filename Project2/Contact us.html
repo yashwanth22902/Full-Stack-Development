@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        #nav {
+            background-color: black;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            background-image: url(contact2.avif);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        header {
+            margin-bottom: 2rem;
+        }
+        .contact-box {
+            background-color: #ffffff;
+            border: 1px solid #dee2e6;
+            border-radius: .375rem;
+            padding: 1.5rem;
+            transition: transform 0.3s;
+        }
+        .contact-box:hover {
+            transform: scale(1.05);
+        }
+        .btn-primary {
+            background-color: #007bff;
+            border-color: #007bff;
+        }
+        .btn-primary:hover {
+            background-color: #0056b3;
+            border-color: #004085;
+        }
+        .btn-outline-primary {
+            border-color: #007bff;
+            color: #007bff;
+        }
+        .btn-outline-primary:hover {
+            background-color: #007bff;
+            color: #ffffff;
+        }
+        a {
+            color: #007bff;
+        }
+        a:hover {
+            color: #0056b3;
+            text-decoration: none;
+        }
+        #cus:hover, #de:hover, #mp:hover {
+            color: orangered;
+        }
+        @media (max-width: 767.98px) {
+            .btn-lg {
+                font-size: .875rem;
+                padding: .5rem 1rem;
+            }
+        }
+        .form-section {
+            background-color: #ffffff;
+            border: 1px solid #dee2e6;
+            border-radius: .375rem;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .form-section h2 {
+            color: #333;
+        }
+        .form-control:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 0 .2rem rgba(38, 143, 255, .25);
+        }
+        .form-control.error {
+            border-color: #dc3545;
+        }
+        .form-text.error {
+            color: #dc3545;
+        }
+        body{
+            background-image: url(Images/contact2.1.png);
+        }
+        #font-awesome{
+          font-size: 6rem;
+          margin-left: 100px;
+        }
+        #fb:hover{
+          color:#1877f2;
+          cursor: pointer;
+        }
+        #insta:hover{
+         background-image: linear-gradient(#A1358D,#D9296B,#FDCB58);
+         cursor: pointer;
+        }
+        #youtube:hover{
+          color: red;
+          cursor: pointer;
+        }
+        #linkedin:hover{
+          color: cornflowerblue;
+          cursor: pointer;
+        }
+        #news{
+          font-family: cursive;
+        }
+        #legend{
+          font-family: 'Bakbak One';font-size: 22px;
+          color:darkcyan;
+        }
+        #find{
+         color: grey;
+        }
+        #find:hover{
+            color: darkseagreen;
+            cursor: pointer;
+        }
+        #find1{
+          color: grey;
+        }
+        #find1:hover{
+            color: darkseagreen;
+            cursor: pointer;
+        }
+        #find2{
+          color: grey;
+        }
+        #find2:hover{
+            color: darkseagreen;
+            cursor: pointer;
+
+        }
+
+
+
+         #footer{
+            /* flex-direction: column;
+             background-image: url(Images/OIP\ 1.jpg);
+             background-repeat: no-repeat;
+            background-size: cover; */
+            /* background-attachment: fixed; */
+            background-color: black;
+        }
+        p{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;  
+            color: white;
+        }
+        h4{
+            color: orangered;
+            opacity: 0.7;
+            text-shadow: 0 0 3px #FF0000;
+        }
+ 
+    </style>
+</head>
+<body class="bg-dark">
+    <nav class="navbar navbar-expand-lg bg-sucess text-dark" style="position: sticky;top: 1px;z-index: +1;" id="nav">
+        <div class="container-fluid">
+            <a href="Index.html"><img src="images/Royal enfield1.webp" class="img-fluid" style="width: 70px; height: 70px; border-radius: 20px; cursor: pointer;"></a>
+           &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;
+           <a class="navbar-brand" href="Index.html" style="color: whitesmoke; font-size: 1rem;"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Home</b></a>
+           <a class="navbar-brand" href="About us.html" style="color: whitesmoke; font-size: 1rem;"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">About Us</b></a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: whitesmoke;">
+                  <b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Shop The Look</b>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="Collections.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Collections</b></a></li>
+                  <a class="navbar-brand" href="Motorcycles.html" style="color: whitesmoke; font-size: 1rem;"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif; color: black;">&nbsp; &nbspMotorcycles</b></a>
+                </ul>
+              </li>
+              
+              <li class="nav-item">
+                <a class="nav-link" href="Contact us.html" style="color: whitesmoke;" ><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Contact Us</b></a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: whitesmoke;">
+                  <b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Rides</b>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="Rides and events.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Rides And Events</b></a></li>
+                  <li><a class="dropdown-item" href="Tour.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Tours</b></a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: whitesmoke;">
+                  <b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">JavaScript</b>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="Bmi.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Bmi</b></a></li>
+                  <li><a class="dropdown-item" href="INR.HTML"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">INR</b></a></li>
+                </ul>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search For Royal" aria-label="Search">
+              <button class="btn btn-outline-success" type="submit"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif; text-decoration: none;">Search</b></button>
+            </form>
+          </div>
+        </div>
+      </nav>
+
+      <div class="container">
+        <header class="text-center my-5">
+            <h1 class="display-4 text-light">Contact Us</h1>
+            <p class="lead text-light">We’d love to hear from you. Whether you have questions, need support, or want to share your ride experiences, we’re here to help.</p>
+        </header>
+ 
+        <section id="contact-info" class="mb-5">
+            <div class="row text-center">
+                <div class="col-md-4 mb-4" id="cus">
+                    <div class="contact-box animate__animated animate__fadeIn">
+                        <h3>Customer Service</h3>
+                        <p class="text-dark"><strong>Phone:</strong>+91 7674061836</p>
+                        <p class="text-dark"><strong>Email:</strong> <a href="mailto:narala@royalenfield.com">narala@royalenfield.com</a></p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" id="de">
+                    <div class="contact-box animate__animated animate__fadeIn animate__delay-1s">
+                        <h3>Dealerships</h3>
+                        <p class="text-dark"><strong>Find a Dealer:</strong> <a href="#">Click here</a></p>
+                        <p class="text-dark"><strong>Email:</strong> <a href="mailto:support@royalenfield.com">support@royalenfield.com</a></p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" id="mp">
+                    <div class="contact-box animate__animated animate__fadeIn animate__delay-2s">
+                        <h3>Media & Press</h3>
+                        <p class="text-dark"><strong>Email:</strong> <a href="mailto:media@royalenfield.com">Yash@royalenfield.com</a></p>
+                        <p class="text-dark"><strong>Phone:</strong>+91 8019822086</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Contact Form Section -->
+        <section id="contact-form" class="form-section" style="background-color:darkslategrey;">
+            <h2 class="text-center mb-4 text-light">Get in Touch</h2>
+            <form action="#" method="post" id="contactForm">
+                <div class="mb-3">
+                    <label for="name" class="form-label text-light">Name</label>
+                    <input type="text" class="form-control" id="name" name="name" required>
+                    <div class="form-text error" id="nameError"></div>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label text-light">Email address</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+                    <div class="form-text error" id="emailError"></div>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label text-light">Message</label>
+                    <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                    <div class="form-text error" id="messageError"></div>
+                </div>
+                <button type="submit" class="btn btn-primary text-light" style="margin-left: 450px;">Send Message</button>
+            </form>
+        </section>
+ 
+        <section id="corporate-office" class="mb-5">
+            <h2 class="text-center mb-4 text-light">Corporate Office</h2>
+            <div class="text-center animate__animated animate__fadeIn animate__delay-3s">
+                <p class="text-light"><strong>Address:</strong> Royal Enfield Motorcycles, 123 Heritage Road, Classic City, CC 45678</p>
+                <p class="text-light"><strong>Phone:</strong>Lokesh:+91 7674061836, Yaswanth:+91 8019822086 </p>
+                <p class="text-light"><strong>Email:</strong> <a href="mailto:corporate@royalenfield.com">corporate@royalenfield.com</a></p>
+            </div>
+        </section>
+ 
+        <section id="social-media" class="mb-5">
+            <h2 class="text-center mb-4 text-light">Connect with Us</h2>
+            <div class="text-center">
+                <a href="#" class="btn btn-primary btn-lg mx-2 animate__animated animate__fadeIn animate__delay-4s">Facebook</a>
+                <a href="#" class="btn btn-lg mx-2 animate__animated animate__fadeIn animate__delay-4s" style="background-color: orangered; opacity: 0.7; color: white;">Instagram</a>
+                <a href="#" class="btn btn-dark btn-lg mx-2 animate__animated animate__fadeIn animate__delay-4s">Twitter</a>
+                <a href="#" class="btn btn-danger btn-lg mx-2 animate__animated animate__fadeIn animate__delay-4s">YouTube</a>
+            </div>
+        </section>
+ 
+        <section id="feedback" class="mb-5">
+            <h2 class="text-center mb-4 text-light">Feedback</h2>
+            <div class="text-center">
+                <p class="text-light">We value your feedback. Share your thoughts, suggestions, or experiences:</p>
+                <a href="#" class="btn btn-outline-primary btn-lg animate__animated animate__fadeIn animate__delay-5s">Feedback Form</a>
+                <p class="mt-3 text-light">Or email us at: <a href="mailto:feedback@royalenfield.com">feedback@royalenfield.com</a></p>
+            </div>
+        </section>
+    </div>
+<br>
+<div class="container-fluid">
+    <div class="row bg-dark">
+        <div class="col-md-4 p-3">
+            <i class="fa-regular fa-hand-spock text-secondary" style="font-size:100px; margin-left: 100px;"></i>
+            <br>
+            <br>
+            <h5 id="find" style="margin-left: 100px;"> Book a Test Ride ></h5>
+        </div>
+        <div class="col-md-4 p-3">
+            <i class="fa-solid fa-map-location-dot text-secondary" style="font-size:100px; margin-left: 100px;"></i>
+            <br>
+
+            <br>
+            <h5 id="find1" style="margin-left: 100px;"> Find A Store ></h5>
+        </div>
+        <div class="col-md-4 p-3">
+            <i class="fa-solid fa-screwdriver-wrench text-secondary"
+                style="font-size:100px; margin-left: 100px;"></i>></i>
+            <br>
+            <br>
+            <h5 id="find2" style="margin-left: 100px;"> Book A Service ></h5>
+        </div>
+
+    </div>
+</div>
+    <div class="container-fluid">
+        <div class="row bg-dark">
+         <div class="col-md-6 text-dark">
+            ghjk
+         </div>
+         <div class="col-md-6 text-warning">
+         <h3 class="text-secondary p-3" style="margin-left: 40px; font-family: 'Bakbak One'">Join the conversation
+           &nbsp;
+           <i class="fa-brands fa-facebook" id="fb"></i>
+           &nbsp; 
+           <i class="fa-brands fa-square-x-twitter text-secondary"></i>
+           &nbsp;
+           <i class="fa-brands fa-youtube" id="youtube"></i>
+           &nbsp;
+           <i class="fa-brands fa-square-instagram" id="insta"></i>
+           &nbsp;
+           <i class="fa-brands fa-linkedin" id="linkedin"></i>
+         </h3>
+         </div>
+        </div>
+     </div>
+      <div class="container-fluid" id="footer">
+       <div class="row">
+           <div class="col-md-2">
+               <h4><b>Motor Cycles</b></h4>
+              <a href="" style="text-decoration: none;">
+                <p>Guerrilla 450<br>
+                    Shotgun 650<br>
+                    New Himalayan<br>
+                    Bullet 350<br>
+                    Super Meteor 650<br>
+                    Hunter 350<br>
+                    Scram 411<br>
+                    Classic 350<br>
+                    Meteor 350<br>
+                    Interceptor 650<br>
+                    Continental GT</p>
+              </a>
+           </div>
+           <div class="col-md-2">
+               <h4><b>Rides & Events</b></h4>
+              <a href="" style="text-decoration: none;">
+                <p>Rides<br>
+                    Rentals<br>
+                    Tours</p>
+              </a>
+           </div>
+           <div class="col-md-2">
+               <h4><b>Support</b></h4>
+              <a href="" style="text-decoration: none;">
+                <p>
+                    Service Centres<br>
+                    Stores<br>
+                    Owner's Manual<br>
+                    Contact Us<br>
+                    Book a Test Ride<br>
+                    Make It Yours<br>
+                    Become a Dealer<br>
+                    Become a Genuine Parts Distributor
+                </p>
+              </a>
+           </div>
+           <div class="col-md-2">
+               <h4><b>About Us</b></h4>
+               <a href="" style="text-decoration: none;">
+                <p>
+                    Since 1901<br>
+                    About Eicher Motors
+                </p>
+               </a>
+           </div>
+           <div class="col-md-2">
+               <h4><b>News & Media</b></h4>
+               <a href="" style="text-decoration: none;">
+                <p>News<br>
+                    Press Releases<br>
+                    Media Kit<br>
+                    Events</p>
+               </a>
+           </div>
+           <div class="col-md-2">
+               <h4><b>Our World</b></h4>
+              <a href="" style="text-decoration: none;">
+                <p>Royal Enfield TV<br>
+                    Royal Enfield App<br>
+                    Royal Enfield Tripper<br>
+                    Royal Enfield Wingman<br>
+                    Royal Enfield Tripper Dash<br>
+                    Reown<br>
+                    Goa Garage Cafe<br>
+                    Custom World<br>
+                    News and Media<br>
+                    Since 1901<br>
+                    Wallpapers<br>
+                    Made In Madras</p>
+              </a>
+           </div>
+       </div>
+   </div>
+
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Clear previous error messages
+            document.querySelectorAll('.form-text.error').forEach(el => el.textContent = '');
+
+            // Simple form validation
+            let valid = true;
+            const name = document.getElementById('name');
+            const email = document.getElementById('email');
+            const message = document.getElementById('message');
+
+            if (name.value.trim() === '') {
+                document.getElementById('nameError').textContent = 'Name is required.';
+                name.classList.add('error');
+                valid = false;
+            }
+
+            if (email.value.trim() === '' || !validateEmail(email.value)) {
+                document.getElementById('emailError').textContent = 'A valid email is required.';
+                email.classList.add('error');
+                valid = false;
+            }
+
+            if (message.value.trim() === '') {
+                document.getElementById('messageError').textContent = 'Message cannot be empty.';
+                message.classList.add('error');
+                valid = false;
+            }
+
+            if (valid) {
+                alert('YOUR QUERY HAS BEEN SENT SUCCESSFULLY');
+                // Here you would typically handle form submission, e.g., sending data to a server
+                this.reset(); // Clear form fields after successful submission
+            }
+        });
+
+        function validateEmail(email) {
+            const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return regex.test(email);
+        }
+    </script>
+</body>
+</html>
+

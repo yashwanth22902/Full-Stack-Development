@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input {
+            background-color: black;
+            color: whitesmoke;
+            border-radius: 20px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-style: oblique;
+            margin: 10px;
+            padding: 2px;
+            text-align: center;
+
+        }
+
+        input:hover {
+            background-color: bisque;
+            color: black;
+            border-radius: 20px;
+
+        }
+
+        div {
+            background-color:black;
+            width: 200px;
+            /* background-image:radial-gradient(yellow,pink,green); */
+        }
+
+        div:hover {
+            background-color: rgb(104, 55, 81);
+        }
+
+        #one {
+            margin-left: 70px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <input type="text" placeholder="Phone Number" id="phn">
+        <br>
+        <input type="submit" onclick="Demo()" id="one">
+        <script>
+            function Demo() {
+                let x = document.getElementById('phn').value
+                let len = x.length
+                if (isNaN(x)) {
+                    alert("phone number  should be anumber")
+                }
+                else if (len != 10) {
+                    alert("phone number should be 10 digits")
+                }
+                else {
+                    alert("thank you" + "=" + x)
+                }
+            }
+        </script>
+    </div>
+</body>
+
+</html>

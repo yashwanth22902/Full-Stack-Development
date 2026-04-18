@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a {
+
+            width: 600px;
+            height: 700px;
+            border: 3px solid black;
+            margin: auto;
+            /* left:0px; */
+            position: relative;
+            overflow: hidden;
+
+        }
+
+        .b {
+            width: 200px;
+            height:700px;
+            background-color:yellow;
+            /* bottom: 0px; */
+            /* bottom: -80px; */
+            position: absolute;
+         bottom: 0px;
+            bottom: -110%;
+             transition: all 2s;
+            /* background-image: url(morning.jpg); */
+        }
+        .a:hover .b{
+            bottom: 0px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="a">
+        <div class="b"></div>
+    </div>
+</body>
+</html>

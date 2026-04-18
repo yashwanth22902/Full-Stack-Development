@@ -1,0 +1,43 @@
+.container{
+    border: 1px solid goldenrod;
+    width: 700px;
+    margin: auto;
+    height: 700px;
+}
+.a{
+    background-color: chartreuse;
+    width: 700px;
+    height: 100px;
+}
+.b{
+    background-color: blue;
+    width: 700px;
+    height: 100px;
+}
+.c{
+    background-color: red;
+    width: 234px;
+    height: 350px;
+    float: left;
+}
+.d{
+    background-color:pink;
+    width: 233px;
+    height: 350px;
+    float:right;
+}
+.e{
+    background-color: yellow;
+    width: 233px;
+    height: 350px;
+    float: right;
+}
+.footer{
+    clear: both;
+    background-color: black;
+    width: 700px;
+    height: 150px;
+}
+img{
+    margin-left: 500px;
+}

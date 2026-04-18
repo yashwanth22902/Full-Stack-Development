@@ -1,0 +1,24 @@
+h3{
+    font-style: oblique;
+}
+h3:hover{
+    background-color:darkcyan;
+    color:bisque;
+    transition: all 2s;
+    cursor: pointer;
+    font-style: italic;
+    box-shadow: 5px 5px 10px 3px silver;
+}
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+img:hover{
+     transition: all 1s;
+      transform: scale(1.05);
+     cursor: pointer;
+
+}
+.card:hover{
+    box-shadow: 5px 5px 10px 3px silver;
+    transition: all 1s ease-in-out;
+}

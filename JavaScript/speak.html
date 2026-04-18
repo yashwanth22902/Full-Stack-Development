@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="one">
+    <button onclick="speak()">speak</button>
+    <script>
+        function speak(){
+            var txt=document.getElementById('one').value  
+            var yash=new SpeechSynthesisUtterance(txt)
+            speechSynthesis.speak(yash)
+        }
+    </script>
+</body>
+</html>

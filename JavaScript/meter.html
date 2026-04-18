@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>METER</h1>
+    <!-- <meter value="" max="1000" id="one"></meter>
+    <script>
+          document.getElementById('one').value="500"
+    </script> -->
+    <input type="password" id="pwd" onkeyup="Demo()" placeholder="Enter your password">
+    <span id="txt"></span>
+    <input type="text"  id="one">
+    <br>
+    <meter value="" min="0" max="100" id="mtr">Meter</meter>
+    <script>
+        function Demo(){
+            let x=document.getElementById('pwd').value 
+            let len=x.length 
+            document.getElementById('mtr').value=len
+            if(len<3){
+                document.getElementById('txt').innerHTML='password is weak'
+            }
+            else if(len>3 && len<6){
+                document.getElementById('txt').innerHTML="password is avareage"
+            }
+            else if(len>10){
+                document.getElementById('txt').innerHTML='password is strong'
+            }
+        }
+    </script>
+</body>
+</html>

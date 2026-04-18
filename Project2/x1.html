@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Effect</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+           
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.1); 
+            border-radius: 10px;
+            padding: 20px;
+            width: 300px;
+            height: 200px;
+            backdrop-filter: blur(10px); 
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            color: #fff;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="glass">
+        <h1>Glass Effect</h1>
+        <p>This is an example of a glass effect using CSS.</p>
+    </div>
+</body>
+</html>

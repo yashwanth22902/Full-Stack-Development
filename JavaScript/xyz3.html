@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text"  id="pwd">
+    <br> <br>
+    <button onclick="demo()">Submit</button>
+    <script>
+        function demo(){
+            let x=document.getElementById("pwd").value
+            let len=x.length
+            if(len<=5){
+                alert("password should be minimun 5 characters")
+            }
+            else if(len>=8){
+                alert("password should not be more than 8 characters")
+            }
+            else{
+                alert("thank you")
+            }
+        }
+    </script>
+</body>
+</html>

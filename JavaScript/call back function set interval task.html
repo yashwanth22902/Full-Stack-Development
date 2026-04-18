@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body id="txt">
+    <script>
+        const Demo=()=>{
+          let x=document.getElementById('txt')
+          if(x.style.background==""){
+            document.getElementById('txt').style.background='yellow'
+          }
+          else if(document.getElementById('txt').style.background=='yellow'){
+            document.getElementById('txt').style.background='red'
+          }
+          else if(document.getElementById('txt').style.background=='red'){
+               document.getElementById('txt').style.background='yellow'
+          }
+        }
+        setInterval("Demo()",2000)
+    </script>
+</body>
+
+</html>

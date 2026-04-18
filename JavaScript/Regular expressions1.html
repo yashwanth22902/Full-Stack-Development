@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let str="Ramireddy Yaswanth Reddy 2000-2-29"
+        // let pat=/[a-z]/ig
+        // let pat=/[0-9]/g
+        let pat=/[^a-z]/gi
+        let result=str.match(pat)
+        document.write(result)
+    </script>
+</body>
+</html>

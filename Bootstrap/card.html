@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 100%;
+            height: 600px;
+            margin: auto;
+            border: 1px solid black;
+            /* background-color: aqua; */
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .a {
+            width: 300px;
+            height: 500px;
+            background-color: green;
+        }
+
+        .b {
+            width: 300px;
+            height: 500px;
+            background-color: black;
+        }
+
+        .c {
+            width: 300px;
+            height: 250px;
+            background-color: orange;
+            margin-top: 250px;
+
+        }
+
+        .d {
+            width: 300px;
+            height: 250px;
+            background-color: blueviolet;
+            margin-top: 250px;
+        }
+
+        h1 {
+            margin-left: 20px;
+        }
+
+        p {
+            margin: auto;
+            padding: 20px;
+            font-size: larger;
+        }
+
+        button {
+            margin-left: 30px;
+            height: 40px;
+            background-color: blue;
+            color: white;
+            border-radius: 30px;
+        }
+
+        @media screen and (max-width:999px) {
+            .container {
+                width: 100%;
+                height: auto;
+                margin: auto;
+               
+            }
+
+            .a {
+                width: 300px;
+                height: 500px;
+                background-color: burlywood;
+            }
+
+            .b {
+                width: 300px;
+                height: 500px;
+                background-color: black;
+            }
+
+            .c {
+                width: 300px;
+                height: 250px;
+                background-color: brown;
+                /* margin-top: 250px; */
+
+            }
+
+            .d {
+                width: 300px;
+                height: 250px;
+                background-color: chartreuse;
+                /* margin-top: 250px;  */
+            }
+        }
+
+        @media screen and (max-width:650px) {
+            .container {
+               width: 100%;
+               height: 1100px;
+               /* margin: auto; */
+                display: flex; 
+               /* justify-content: space-around;
+               /* align-items: center; */
+               flex-direction: column; 
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="a">
+            <div class="c">
+                <h1>Card Tittle</h1>
+                <p>some quick example text to build on the card title and make up the bulk of thee cards content</p>
+                <br> <br><button>Go to some where</button>
+            </div>
+        </div>
+        <div class="b">
+            <div class="d">
+                <h1>Card Tittle</h1>
+                <p>some quick example text to build on the card title and make up the bulk of thee cards content</p>
+                <br> <br><button>Go to some where</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

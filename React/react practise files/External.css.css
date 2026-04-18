@@ -1,0 +1,21 @@
+h1{
+    color: palegreen;
+    background-color: black;
+}
+h2{
+    color: red;
+}
+.one{
+   color: blue;
+   background-color: cadetblue;
+   box-shadow: 5px 3px 5px green;
+}
+#one{
+    color: c;
+}
+h3:nth-child(odd){
+    color: blueviolet;
+}
+h3:nth-child(even){
+    color: darkorange;
+}

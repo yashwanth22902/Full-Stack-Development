@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 1000px;
+            height: 600px;
+            margin: auto;
+            border: 3px solid green;
+            display: flex;
+            align-items: center;
+            flex-direction: row;
+            //flex-direction: column;
+            justify-content: space-around;
+            //justify-content: space-between;
+        }
+        .a{
+            width: 300px;
+            height: 200px;
+            border: 3px solid yellow;
+        }
+        .b{
+            width: 300px;
+            height: 200px;
+            border: 3px solid blue;
+        }
+        img{
+            width: 300px;
+            height: 200px;
+        }
+        @media screen and (max-width:999px){
+            .container {
+                width: 350px;
+                margin: auto;
+                height: 700px;
+                border: 1px solid black;
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+                flex-direction: column;
+            }
+            .a {
+                width: 300px;
+                height: 200px;
+            }
+            .b{
+                width: 300px;
+                height: 200px;
+            }
+        }
+        @media screen and (max-width:500px){
+            .container {
+                width: 350px;
+                margin: auto;
+                height: 700px;
+                border: 1px solid black;
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="a">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque cupiditate autem similique sint vero minus? Totam, in voluptatem? Autem architecto illo laborum consequatur, cupiditate amet. Eos voluptatum sunt sint? Recusandae?</div>
+        <div class="b"><img src="nature.jpg" alt=""></div>
+    </div>
+</body>
+</html>m

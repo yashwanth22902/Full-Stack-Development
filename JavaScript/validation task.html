@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" onblur="Demo()" id="txt">
+    <span id="txt1"></span>
+
+    <script>
+
+        function Demo() {
+            let val = document.getElementById('txt').value
+
+            if (val == "") {
+                document.getElementById('txt').style.background = 'red'
+            }
+            else{
+                document.getElementById('txt').style.background ='yellow'
+            }
+        }
+        //  function Demo1() {
+        //      document.getElementById('txt').style.background = 'yellow'
+
+        //  }
+    </script>
+</body>
+
+</html>

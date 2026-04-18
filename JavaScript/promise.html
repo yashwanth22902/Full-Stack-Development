@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>PROMISE</h1>
+    <script>
+        var promise=new Promise((resolve,reject)=>{
+            let x=["yash"]
+            let y=["yash","reddy"]
+           
+            if(x[0]==y[1]){
+                resolve()
+            }
+            else{
+                reject()
+            }
+        })
+        promise.then(()=>{
+            document.write('SUCCESSFUL')
+        })
+        .catch(()=>{
+            document.write('404 ERROR FOUND')
+        })
+    </script>
+</body>
+</html>

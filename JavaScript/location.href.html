@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <select id="one" onchange="Demo()">
+        <option value="https://google.com">Google</option>
+        <option value="https://furnitureyls.netlify.app/">Furniture</option>
+        <option value="https://facebook.com">Facebook</option>
+    </select>
+    <h1>JAVASCRIPT LOCATION</h1>
+    <script>
+      function Demo(){
+        let x=document.getElementById('one').value 
+        window.location.href=x
+      }
+    </script>
+</body>
+</html>

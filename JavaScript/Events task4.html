@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input{
+            background-color: black;
+            color: white;
+        }
+        h2{
+            color: red;
+            font-style: oblique;
+        }
+    </style>
+</head>
+<body>
+  Telugu<input type="checkbox" value="Telugu" id="one">
+  <br>
+  English<input type="checkbox" value="English" id="two">
+  <br>
+  <input type="submit" value="Click"  onclick="Demo()">
+  <h2 id="txt"></h2>
+  <script>
+    function Demo(){
+        let val1=document.getElementById('one')
+        let val2=document.getElementById('two')
+        if(val1.checked && val2.checked){
+            document.getElementById('txt').innerHTML=val1.value.toUpperCase()+" "+val2.value
+        }
+        else if(val1.checked){
+            document.getElementById('txt').innerHTML=val1.value
+        }
+        else if(val2.checked){
+            document.getElementById('txt').innerHTML=val2.value
+        }
+        else{
+            document.getElementById('txt').innerHTML='Select Any one of language from above list'
+        }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="info" placeholder="Enter email">
+    <br>
+    <input type="button" value="Getdata" onclick="Demo()" >
+    <script>
+        function Demo(){
+            let val=document.getElementById('info').value
+            let symbol=val.includes("@")
+            let symbol1=val.includes(".")
+            let len=val.length
+            // alert(val)
+            if(val==""){
+                alert("It should not be a empty")
+                alert("Please fill the form")
+            }
+            else if(val.length<=15){
+                alert("It should contain 15 digits only")
+                alert(val.length)
+            }
+         else if(symbol==false)
+         {        
+        alert("It should contain a '@' symbol")
+          }      
+          else if(symbol1==false){        
+        alert("It should contain a '.' symbol")
+          }      
+        else{
+            alert('Thank u 😊 '+val)
+            alert("Have a nice day!")  
+        }
+        }
+    </script>
+</body>
+</html>

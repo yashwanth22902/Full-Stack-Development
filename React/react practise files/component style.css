@@ -1,0 +1,23 @@
+.container{
+    border: 2px solid cornflowerblue;
+    margin: auto;
+}
+.container1{
+    text-shadow: 5px 5px 5px solid yellow;
+    margin: auto;
+    border: 2px solid green;
+    width: 300px;
+    height: 220px;
+    background-color: cornflowerblue;
+}
+.container2{
+    margin: auto;
+    border: 2px solid orangered;
+    width: 1150px;
+    height: 100px;
+}
+input:hover{
+    background-color: black;
+    color: red;
+    border-radius: 20px;
+}

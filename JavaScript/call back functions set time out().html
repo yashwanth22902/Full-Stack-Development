@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body id="txt">
+    <!-- <h1 id="txt1"></h1> -->
+     <script>
+        const Demo = () => {
+            // alert("CALL BACK FUNCTIONS SET TIME OUT()")
+            document.getElementById('txt').style.background = "violet"
+        }
+        setTimeout('Demo()', 2000)
+    </script>
+    <!-- <script>
+        function Demo(){
+            let obj=new Date()
+            let time=obj.toLocaleTimeString()
+            document.getElementById('txt1').innerHTML=time
+        }
+        setInterval("Demo()",2000)
+    </script> -->
+</body>
+
+</html>

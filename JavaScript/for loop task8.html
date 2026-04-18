@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Months Dropdown using Date Methods</title>
+</head>
+
+<body>
+
+    <select id="monthDropdown">
+        <option value="">Select a month</option>
+    </select>
+
+    <script>
+
+        var select = document.getElementById("monthDropdown");
+
+
+        for (var i = 0; i < 12; i++) {
+
+            var date = new Date(2000, i, 1);l
+
+            var monthName = date.toLocaleString('default', { month: 'long' });
+            var option = document.createElement("option");
+
+            option.text = monthName;
+            option.value = i + 1;
+            select.appendChild(option);
+        }
+    </script>
+
+</body>
+
+</html>

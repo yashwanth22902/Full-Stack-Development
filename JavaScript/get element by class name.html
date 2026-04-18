@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="one">getElementByTagName</p>
+   <p class="one">YASWANTH REDDY RAMIREDDY</p>
+   <p class="one">CHENNA KRISHNA REDDY RAMIREDDY</p>
+   <button onclick="Demo()">UPDATE THE CONTENT</button>
+   <script>
+    const Demo=()=>{
+        let x=document.getElementsByClassName('one')
+        x[0].innerHTML='Nanna'
+        x[1].innerHTML='Amma'
+        x[0].style.color='green'
+        x[1].style.color='blue'
+    }
+   </script>
+</body>
+</html>

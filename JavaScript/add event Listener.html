@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="one">
+   <h1>addEventListener</h1>
+    <button id="btn1">hello</button>
+   <!-- <button id="btn2">mouseout</button> -->
+   <script>
+    //   let x=document.getElementById('btn1')
+    let x=document.querySelector('#btn1')
+      x.addEventListener('click',Demo)
+      function Demo(){
+        document.getElementById('one').style.background='red'
+      }
+   </script>
+   
+
+    <!-- <script>
+        document.addEventListener('click',function(){
+            document.getElementById('one').style.background='red'
+        })
+    </script> -->
+    <!-- <script>
+        document.addEventListener('click',Demo)
+        function Demo(){
+            document.getElementById('one').style.background='green'
+        }
+    </script> -->
+    <!-- <script>
+        document.getElementById('btn1').addEventListener("mouseover", function(){
+         document.getElementById('btn2').addEventListener("mouseout",function(){
+            alert('hello yaswanth reddy')
+         })
+        })
+    </script> -->
+</body>
+</html>

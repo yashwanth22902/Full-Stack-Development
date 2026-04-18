@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    #nav{
+      background-color: black;
+    }
+    #nav:hover{
+      color: red;
+      text-decoration: underline;
+    }
+    .gallery {
+      max-width: 800px;
+      height: 450px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    img {
+      max-width: 100%;
+
+    }
+
+    .gallery-pannel img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.5s ease;
+    }
+
+    .gallery-pannel {
+      flex: 1;
+      border-radius: 0.75rem;
+      overflow: hidden;
+      cursor: pointer;
+      transition: flex 0.5s ease-in-out;
+    }
+
+    .gallery-pannel:hover {
+      flex: 2.5
+    }
+    body, html {
+    margin: 0;
+    padding: 0;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+}
+
+
+.image {
+    display: block;
+    width: 100%;
+     
+    height: auto; 
+}
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 3s ease;
+    cursor: pointer;
+       background: rgba(255, 255, 255, 0.2);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.3); 
+ background: rgba(255, 255, 255, 0.2);
+border-radius: 13px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+
+.overlay-text {
+      font-size: 20px; 
+      text-align: center;
+  }
+
+  .image-container:hover .overlay {
+      opacity: 1;
+      transition: all 2s;
+  }
+
+  .image-container:hover .image {
+      opacity: 0;
+      transition: all 2s;
+  }
+  #font-awesome{
+          font-size: 6rem;
+          margin-left: 100px;
+        }
+        #fb:hover{
+          color:#1877f2;
+          cursor: pointer;
+        }
+        #insta:hover{
+         background-image: linear-gradient(#A1358D,#D9296B,#FDCB58);
+         cursor: pointer;
+        }
+        #youtube:hover{
+          color: red;
+          cursor: pointer;
+        }
+        #linkedin:hover{
+          color: cornflowerblue;
+          cursor: pointer;
+        }
+        #news{
+          font-family: cursive;
+        }
+        #legend{
+          font-family: 'Bakbak One';font-size: 22px;
+          color:darkcyan;
+        }
+        #find{
+         color: grey;
+        }
+        #find:hover{
+            color: darkseagreen;
+            cursor: pointer;
+        }
+        #find1{
+          color: grey;
+        }
+        #find1:hover{
+            color: darkseagreen;
+            cursor: pointer;
+        }
+        #find2{
+          color: grey;
+        }
+        #find2:hover{
+            color: darkseagreen;
+            cursor: pointer;
+
+        }
+
+
+
+         #footer{
+            /* flex-direction: column;
+             background-image: url(Images/OIP\ 1.jpg);
+             background-repeat: no-repeat;
+            background-size: cover; */
+            /* background-attachment: fixed; */
+            background-color: black;
+        }
+        p{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;  
+            color: white;
+        }
+        h4{
+            color: orangered;
+            opacity: 0.7;
+            text-shadow: 0 0 3px #FF0000;
+        }
+ 
+    </style>
+</head>
+
+<body class="bg-dark">
+  <!-- NAVBAR STARTS HERE -->
+  <nav class="navbar navbar-expand-lg bg-sucess text-dark" style="position: sticky;top: 1px;z-index: +1;" id="nav">
+    <div class="container-fluid">
+      <a href="Index.html"><img src="images/Royal enfield1.webp" class="img-fluid" style="width: 70px; height: 70px; border-radius: 20px; cursor: pointer;"></a>
+       &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;
+       <a class="navbar-brand" href="Index.html" style="color: whitesmoke; font-size: 1rem;"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Home</b></a>
+       <a class="navbar-brand" href="About us.html" style="color: whitesmoke; font-size: 1rem;"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">About Us</b></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: whitesmoke;">
+              <b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Shop The Look</b>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="Collections.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Collections</b></a></li>
+              <a class="navbar-brand" href="Motorcycles.html" style="color: whitesmoke; font-size: 1rem;"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif; color: black;">Motorcycles</b></a>
+            </ul>
+          </li>
+        
+          <li class="nav-item">
+            <a class="nav-link" href="Contact us.html" style="color: whitesmoke;" ><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Contact Us</b></a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: whitesmoke;">
+              <b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Rides</b>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="Rides and events.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Rides And Events</b></a></li>
+              <li><a class="dropdown-item" href="Tour.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Tours</b></a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: whitesmoke;">
+              <b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">JavaScript</b>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="Bmi.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Bmi</b></a></li>
+              <li><a class="dropdown-item" href="INR.HTML"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">INR</b></a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search For Royal" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif; text-decoration: none;">Search</b></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- NAVBAR ENDS HERE -->
+  <!-- IMAGE PANNEL STARTS HERE -->
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-12">
+              <div class="gallery">
+                <div class="gallery-pannel">
+                  <img src="Images/rides and events.png" alt="">
+                </div>
+                <div class="gallery-pannel">
+                  <img src="Images/rides and events 2.jpg" alt="">
+                </div>
+                <div class="gallery-pannel">
+                  <img src="Images/rides and events 3.jpg" alt="">
+                </div>
+                <div class="gallery-pannel">
+                  <img src="Images/win-your-holiday.avif" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- IMAGE PANNEL -->
+   <br>
+  <!-- IMAGE HOVER MATTER STARTS HERE -->
+  <div class="container">
+    <div class="row">
+        <div class="col-md-4">
+            <div class="image-container">
+              <img src="Images/adventure.jpg" class="rounded float-start img-fluid" alt="...">
+              <h1 class="text-center text-light">Adventure</h1>
+                <div class="overlay">
+                    <p class="overlay-text">Unlocking your explorer mindset, rides from Royal Enfield giving you a taste of true blue adventures from around the world are now within reach. Join now!</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="image-container">
+              <img src="Images/discover.jpg" class="rounded float-start img-fluid" alt="...">
+              <h1 class="text-center text-light">Discovery</h1>
+                <div class="overlay">
+                    <p class="overlay-text">Unlocking your explorer mindset, rides from Royal Enfield giving you a taste of true blue adventures from around the world are now within reach. Join now!</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="image-container">
+              <img src="Images/training-banner-desktop.avif" class="rounded float-start img-fluid" alt="...">
+              <h1 class="text-center text-light">Training</h1>
+                <div class="overlay">
+                    <p class="overlay-text">Get Adventure ready as the Trail School levels you up enabling you to take on those backyard trails with ease. Start your adventures here!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+  <!-- IMAGE HOVER MATTER ENDS HERE -->
+<br> <br>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-12 text-light">
+        <h1 class="text-center">EASY GOING RENTALS</h1>
+      </div>
+      </div>
+    </div>
+    
+       <div class="container">
+           <div class="row">
+            <div class="col-md-12 text-center text-light">
+              <p>Overview: Easy Going Rentals offers a straightforward and hassle-free way to rent Royal Enfield motorcycles, ideal for enthusiasts and travelers looking to explore on two wheels. Here’s what you can expect
+                A range of Royal Enfield models to choose from, catering to different riding preferences and trip needs.
+        Simple online booking process with options for short-term and long-term rentals.
+               </p>
+            </div>
+           </div>
+       </div>
+  
+  </div>
+  <br> <br>
+  <div class="container">
+        <div class="row">
+      <div class="col-md-3">
+        
+        <div class="card">
+          <div class="card-body bg-dark">
+            <h5 class="card-title" >
+              <img src="Images/image.png" class="img-fluid" style="width: 50px; height: 50px;">
+            </h5>
+            <h5 class="text-light text-center">RE ASSURED PARTNER</h5>
+            <h6 class="card-subtitle mb-2 text-body-secondary">Card subtitle</h6>
+            <p class="card-text text-light" style="margin-bottom: 30px;">Trusted partners have been vetted for reliability and high standards.
+              Competitive Rates: Direct booking may offer better rates or exclusive deals.
+            </p>
+            
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        
+        <div class="card">
+          <div class="card-body bg-dark">
+            <h5 class="card-title" >
+              <img src="Images/globe_white.svg" class="img-fluid" style="width: 50px; height: 50px;">
+            </h5>
+            <h5 class="text-light text-center">DESTINATIONS</h5>
+            <h6 class="card-subtitle mb-2 text-body-secondary">Card subtitle</h6>
+            <p class="card-text text-light" style="margin-bottom: 30px;">Experience local cultures and traditions as you travel between destinations. The open road on a Royal Enfield providesinteract with locals, 
+            </p>
+            
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        
+        <div class="card">
+          <div class="card-body bg-dark">
+            <h5 class="card-title" >
+              <img src="Images/Certification8.svg" class="img-fluid" style="width: 50px; height: 50px;">
+            </h5>
+            <h5 class="text-light text-center">CERTIFICATION</h5>
+            <h6 class="card-subtitle mb-2 text-body-secondary">Card subtitle</h6>
+            <p class="card-text text-light" style="margin-bottom: 30px;"> The certification process ensures that every motorcycle adheres to Royal Enfield’s standards.Bikes  rigorous checks are certified,
+            </p>
+            
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        
+        <div class="card">
+          <div class="card-body bg-dark">
+            <h5 class="card-title" >
+              <img src="Images/OnlinePayment3.svg" class="img-fluid" style="width: 50px; height: 50px;">
+            </h5>
+            <h5 class="text-light text-center">EASY PAYMENT</h5>
+            <h6 class="card-subtitle mb-2 text-body-secondary">Card subtitle</h6>
+            <p class="card-text text-light" style="margin-bottom: 30px;">Once your payment is processed, you’ll receive immediate confirmation of your booking. reservation is confirmed right away payment is processed,
+            </p>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br> 
+  <br>
+  <div class="container-fluid">
+    <div class="row bg-dark">
+        <div class="col-md-4 p-3">
+            <i class="fa-regular fa-hand-spock text-secondary" style="font-size:100px; margin-left: 100px;"></i>
+            <br>
+            <br>
+            <h5 id="find" style="margin-left: 100px;"> Book a Test Ride ></h5>
+        </div>
+        <div class="col-md-4 p-3">
+            <i class="fa-solid fa-map-location-dot text-secondary" style="font-size:100px; margin-left: 100px;"></i>
+            <br>
+
+            <br>
+            <h5 id="find1" style="margin-left: 100px;"> Find A Store ></h5>
+        </div>
+        <div class="col-md-4 p-3">
+            <i class="fa-solid fa-screwdriver-wrench text-secondary"
+                style="font-size:100px; margin-left: 100px;"></i>></i>
+            <br>
+            <br>
+            <h5 id="find2" style="margin-left: 100px;"> Book A Service ></h5>
+        </div>
+
+    </div>
+</div>
+  <br>
+  <div class="container-fluid">
+     <div class="row bg-dark">
+      <div class="col-md-6 text-dark">
+         ghjk
+      </div>
+      <div class="col-md-6 text-warning">
+      <h3 class="text-secondary p-3" style="margin-left: 40px; font-family: 'Bakbak One'">Join the conversation
+        &nbsp;
+        <i class="fa-brands fa-facebook" id="fb"></i>
+        &nbsp; 
+        <i class="fa-brands fa-square-x-twitter text-secondary"></i>
+        &nbsp;
+        <i class="fa-brands fa-youtube" id="youtube"></i>
+        &nbsp;
+        <i class="fa-brands fa-square-instagram" id="insta"></i>
+        &nbsp;
+        <i class="fa-brands fa-linkedin" id="linkedin"></i>
+      </h3>
+      </div>
+     </div>
+  </div>
+   <div class="container-fluid" id="footer">
+    <div class="row">
+        <div class="col-md-2">
+            <h4><b>Motor Cycles</b></h4>
+           <a href="" style="text-decoration: none;">
+            <p>Guerrilla 450<br>
+              Shotgun 650<br>
+              New Himalayan<br>
+              Bullet 350<br>
+              Super Meteor 650<br>
+              Hunter 350<br>
+              Scram 411<br>
+              Classic 350<br>
+              Meteor 350<br>
+              Interceptor 650<br>
+              Continental GT</p>
+           </a>
+        </div>
+        <div class="col-md-2">
+            <h4><b>Rides & Events</b></h4>
+            <a href="" style="text-decoration: none;">
+              <p>Rides<br>
+                Rentals<br>
+                Tours</p>
+            </a>
+        </div>
+        <div class="col-md-2">
+            <h4><b>Support</b></h4>
+            <a href="" style="text-decoration: none;">
+              <p>
+                Service Centres<br>
+                Stores<br>
+                Owner's Manual<br>
+                Contact Us<br>
+                Book a Test Ride<br>
+                Make It Yours<br>
+                Become a Dealer<br>
+                Become a Genuine Parts Distributor
+            </p>
+            </a>
+        </div>
+        <div class="col-md-2">
+            <h4><b>About Us</b></h4>
+            <a href="" style="text-decoration: none;">
+              <p>
+                Since 1901<br>
+                About Eicher Motors
+            </p>
+            </a>
+        </div>
+        <div class="col-md-2">
+            <h4><b>News & Media</b></h4>
+            <a href="" style="text-decoration: none;">
+              <p>News<br>
+                Press Releases<br>
+                Media Kit<br>
+                Events</p>
+            </a>
+        </div>
+        <div class="col-md-2">
+            <h4><b>Our World</b></h4>
+            <a href="" style="text-decoration: none;">
+              <p>Royal Enfield TV<br>
+                Royal Enfield App<br>
+                Royal Enfield Tripper<br>
+                Royal Enfield Wingman<br>
+                Royal Enfield Tripper Dash<br>
+                Reown<br>
+                Goa Garage Cafe<br>
+                Custom World<br>
+                News and Media<br>
+                Since 1901<br>
+                Wallpapers<br>
+                Made In Madras</p>
+            </a>
+        </div>
+    </div>
+</div>
+</body>
+
+</html>

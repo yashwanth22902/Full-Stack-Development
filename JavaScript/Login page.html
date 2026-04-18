@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+.one {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+.one label {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #333;
+}
+.one input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+    background-color: black;
+}
+.one input {
+    color: #ffffff;
+   
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+.a{
+    background-color: black;
+}
+a:hover{
+    background-color: blue;
+}
+h1{
+    margin-left: 40px;
+}
+    </style>
+</head>
+<body>
+   <div class="container">
+    <div class="one">
+        <!-- <h1>LOGIN PAGE</h1> -->
+        <label>User Id:
+            <input type="text" placeholder="Enter Your UserId" id="uid">
+        </label>
+        <label>Password:
+            <input type="text" placeholder="Enter Your Password" id="pwd">
+        </label>
+        <label>
+            <input type="submit" class="a" onclick="Demo()">
+        </label>
+    </div>
+   </div>
+   <script>
+    function Demo(){
+    let x=document.getElementById('uid').value 
+    let y=document.getElementById('pwd').value 
+    if(x=='yaswanth' && y=='Yash@143'){
+        window.location.href="Onchange.html"
+    }
+    else{
+        alert("Invalid Username or Invalid Password")
+    }
+}
+   </script>
+</body>
+</html>

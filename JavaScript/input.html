@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 300px;
+            height: 300px;
+            text-align: center;
+            padding: 20px;
+            border-radius: 20px;
+        }
+        .card img{
+            width: 200px;
+            height: 200px;
+            margin: 10px 0 10px 0;
+            border-radius: 50%;
+            padding: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Image Upload</h1>
+        <div class="card">
+            <img src="Screenshot_2024-09-16_154214-removebg-preview.png" alt="" id="profile-pic">
+        </div>
+        <input type="file" name="" id="imageupload" accept="images/">
+    </div>
+    <script>
+        const profilepic=document.getElementById("Screenshot_2024-09-16_154214-removebg-preview.png")
+        const inputfile=document.getElementById("imageupload")
+        inputfile.onchange=function(){
+            profilepic.src.URL=createObjectURL(inputfile.files[0])        }
+    </script>
+</body>
+</html>

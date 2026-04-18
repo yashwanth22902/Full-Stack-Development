@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="txt1"></h1>
+      <script>
+        const Demo=()=>{
+            let obj=new Date()
+            let time=obj.toLocaleTimeString()
+            document.getElementById('txt1').innerHTML=time
+        }
+        setInterval("Demo()",1000)
+    </script>
+    <!-- <script>
+        const Demo=()=>{
+            document.getElementById("txt1").innerHTML +="hello"
+        }
+        setInterval("Demo()",1000)
+    </script> -->
+</body>
+</html>

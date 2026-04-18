@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        #nav{
+            background-color: black;
+        }
+        #font-awesome{
+          font-size: 6rem;
+          margin-left: 100px;
+        }
+        #fb:hover{
+          color:#1877f2;
+          cursor: pointer;
+        }
+        #insta:hover{
+         background-image: linear-gradient(#A1358D,#D9296B,#FDCB58);
+         cursor: pointer;
+        }
+        #youtube:hover{
+          color: red;
+          cursor: pointer;
+        }
+        #linkedin:hover{
+          color: cornflowerblue;
+          cursor: pointer;
+        }
+        #news{
+          font-family: cursive;
+        }
+        #legend{
+          font-family: 'Bakbak One';font-size: 22px;
+          color:darkcyan;
+        }
+        #find{
+         color: grey;
+        }
+        #find:hover{
+            color: darkseagreen;
+            cursor: pointer;
+        }
+        #find1{
+          color: grey;
+        }
+        #find1:hover{
+            color: darkseagreen;
+            cursor: pointer;
+        }
+        #find2{
+          color: grey;
+        }
+        #find2:hover{
+            color: darkseagreen;
+            cursor: pointer;
+
+        }
+
+
+
+         #footer{
+            flex-direction: column;
+             /* background-image: url(Images/OIP\ 1.jpg);
+             background-repeat: no-repeat;
+            background-size: cover; */
+            /* background-attachment: fixed; */
+            background-color: black;
+        }
+        p{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;  
+            color: white;
+        }
+        h4{
+            color: orangered;
+            opacity: 0.7;
+            text-shadow: 0 0 3px #FF0000;
+        }img:hover{
+           transition: all 2s;
+           /* transform: rotateX(180deg); */
+           /* transform: rotate(0.5turn); */
+           /* transform: rotate3d(1, 2, 3, 10deg); */
+            transform: translateY(3in); 
+           /* transform: scale3d(2.5, 1.2, 0.3); */
+           /* transform: skewY(0.07rad); */
+        }
+    </style>
+</head>
+<body class="bg-dark">
+    <nav class="navbar navbar-expand-lg bg-sucess text-dark" style="position: sticky;top: 1px;z-index: +1;" id="nav">
+        <div class="container-fluid">
+          <a href="Index.html"><img src="images/Royal enfield1.webp" class="img-fluid" style="width: 70px; height: 70px; border-radius: 20px; cursor: pointer;"></a>
+           &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;
+           <a class="navbar-brand" href="Index.html" style="color: whitesmoke; font-size: 1rem;"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Home</b></a>
+           <a class="navbar-brand" href="About us.html" style="color: whitesmoke; font-size: 1rem;"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">About Us</b></a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: whitesmoke;">
+                  <b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Shop The Look</b>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="Collections.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Collections</b></a></li>
+                  <li><a class="dropdown-item" href="Motorcycles.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif; color: black;">Motorcycles</b></a></li>
+                </ul>
+              </li>
+              
+        
+              <li class="nav-item">
+                <a class="nav-link" href="Contact us.html" style="color: whitesmoke;" ><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Contact Us</b></a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: whitesmoke;">
+                  <b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Rides</b>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="Rides and events.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Rides And Events</b></a></li>
+                  <li><a class="dropdown-item" href="Tour.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Tours</b></a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: whitesmoke;">
+                  <b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">JavaScript</b>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="Bmi.html"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Bmi</b></a></li>
+                  <li><a class="dropdown-item" href="INR.HTML"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif;">INR</b></a></li>
+                </ul>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search For Royal" aria-label="Search">
+              <button class="btn btn-outline-success" type="submit"><b style="font-family: Verdana, Geneva, Tahoma, sans-serif; text-decoration: none;">Search</b></button>
+            </form>
+          </div>
+        </div>
+    </nav>
+      <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <img src="Images/About us.webp" alt="" class="img-fluid">
+                <h1 style="position:relative; top: -160px; color: black; font-family: Verdana, Geneva, Tahoma, sans-serif;" class="text-center">ABOUT US</h1>
+            </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <h1 class="text-center text-light mt-5">THE EARLY YEARS</h1>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;margin-bottom: 200px;" class="text-light text-center">
+                    When the first Royal Enfield motorcycle rolled out in 1901, it marked the beginning of an endearing story that would transform into a legendary tale by the turn of the century. Aptly christened “Made Like a Gun,” this phrase perfectly captures the essence of the motorcycles’ simple, resilient, and dependable nature. Designed to withstand the harshest conditions, these machines have become synonymous with durability and reliability. This foundational ethos continues to inspire every motorcycle Royal Enfield builds, ensuring that each new model carries forward the legacy of strength and perseverance established over a century ago.
+                </p>
+              
+            </div>
+            <div class="col-md-6">
+                <img src="Images/The_early_years.webp" alt="" class="img-fluid" style="border-radius: 20px;">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <img src="Images/The_indian_connection.webp" alt="" class="img-fluid" style="border-radius: 20px;">
+            </div>
+            <div class="col-md-6">
+                <h1 class="text-center text-light mt-5">
+                    THE INDIAN CONNECTION
+                </h1>
+                <p class="text-center text-light" style="font-family: Verdana, Geneva, Tahoma, sans-serif;">
+                    The British roots of Royal Enfield got an Indian soul in 1955, when Madras Motors started manufacturing the motorcycles in Chennai. Six decades later, it has led the leisure motorcycling culture in India from the front. The iconic motorcycles have been accomplices to a thousand adventures and the dependable steed of the men in uniform. The upbeat response to the latest models is testimony to the fact that motorcycles are still trusted, loved and rode upon.
+                </p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <h1 class="text-center text-light mt-5">
+                    THE PURSUIT OF EXPLORATION
+                </h1>
+                <p class="text-center text-light" style="font-family: Verdana, Geneva, Tahoma, sans-serif;">
+                    The forty bravehearts who rode their Royal Enfields to Khardung-la for the first time in 1997, set off a culture of explorations. Since then, Royal Enfield motorcycles have been allies to many such epic trips. This active pursuit to ride to new places, in a simple and unhurried manner, is what makes for Royal Enfield’s purpose of delivering pure motorcycling experience.
+                </p>
+            </div>
+            <div class="col-md-6">
+                <img src="Images/The_pursuit_of_exploration.webp" alt="" class="img-fluid" style="border-radius: 20px;">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <img src="Images/Inspired_by_a_motorcycling_way_of_life.webp" alt="" class="img-fluid" style="border-radius: 20px;">
+            </div>
+            <div class="col-md-6">
+                <h1 class="text-center text-light mt-5">
+                    INSPIRED BY A MOTORCYCLING WAY OF LIFE
+                </h1>
+                <p class="text-center text-light" style="font-family: Verdana, Geneva, Tahoma, sans-serif;">
+                    When the first Royal Enfield motorcycle rolled out in 1901, it was the beginning of an endearing story that would turn into a legend by the turn of the century. Aptly christened - Made Like a Gun - the phrase epitomize the simple, resilient and dependable machines that have stood the test of time and terrain. It continues to be one of the key inspirations for everything that Royal Enfield builds.
+                </p>
+            </div>
+        </div>
+      </div>
+      <div class="container-fluid">
+        <div class="row bg-dark">
+            <div class="col-md-4 p-3">
+                <i class="fa-regular fa-hand-spock text-secondary" style="font-size:100px; margin-left: 100px;"></i>
+                <br>
+                <br>
+                <h5 id="find" style="margin-left: 100px;"> Book a Test Ride ></h5>
+            </div>
+            <div class="col-md-4 p-3">
+                <i class="fa-solid fa-map-location-dot text-secondary" style="font-size:100px; margin-left: 100px;"></i>
+                <br>
+ 
+                <br>
+                <h5 id="find1" style="margin-left: 100px;"> Find A Store ></h5>
+            </div>
+            <div class="col-md-4 p-3">
+                <i class="fa-solid fa-screwdriver-wrench text-secondary"
+                    style="font-size:100px; margin-left: 100px;"></i>></i>
+                <br>
+                <br>
+                <h5 id="find2" style="margin-left: 100px;"> Book A Service ></h5>
+            </div>
+ 
+        </div>
+    </div>
+      <br>
+      <div class="container-fluid">
+         <div class="row bg-dark">
+          <div class="col-md-6 text-dark">
+             ghjk
+          </div>
+          <div class="col-md-6 text-warning">
+          <h3 class="text-secondary p-3" style="margin-left: 40px; font-family: 'Bakbak One'">Join the conversation
+            &nbsp;
+            <i class="fa-brands fa-facebook" id="fb"></i>
+            &nbsp; 
+            <i class="fa-brands fa-square-x-twitter text-secondary"></i>
+            &nbsp;
+            <i class="fa-brands fa-youtube" id="youtube"></i>
+            &nbsp;
+            <i class="fa-brands fa-square-instagram" id="insta"></i>
+            &nbsp;
+            <i class="fa-brands fa-linkedin" id="linkedin"></i>
+          </h3>
+          </div>
+         </div>
+      </div>
+       <div class="container-fluid" id="footer">
+        <div class="row">
+            <div class="col-md-2">
+                <h4><b>Motor Cycles</b></h4>
+                <a href="" style="text-decoration: none;">
+                  <p>Guerrilla 450<br>
+                    Shotgun 650<br>
+                    New Himalayan<br>
+                    Bullet 350<br>
+                    Super Meteor 650<br>
+                    Hunter 350<br>
+                    Scram 411<br>
+                    Classic 350<br>
+                    Meteor 350<br>
+                    Interceptor 650<br>
+                    Continental GT</p>
+                </a>
+            </div>
+            <div class="col-md-2">
+                <h4><b>Rides & Events</b></h4>
+                <a href="" style="text-decoration: none;">
+                  <p>Rides<br>
+                    Rentals<br>
+                    Tours</p>
+                </a>
+            </div>
+            <div class="col-md-2">
+                <h4><b>Support</b></h4>
+                <a href="" style="text-decoration: none;">
+                  <p>
+                    Service Centres<br>
+                    Stores<br>
+                    Owner's Manual<br>
+                    Contact Us<br>
+                    Book a Test Ride<br>
+                    Make It Yours<br>
+                    Become a Dealer<br>
+                    Become a Genuine Parts Distributor
+                </p>
+                </a>
+            </div>
+            <div class="col-md-2">
+                <h4><b>About Us</b></h4>
+               <a href="" style="text-decoration: none;">
+                <p>
+                  Since 1901<br>
+                  About Eicher Motors
+              </p>
+               </a>
+            </div>
+            <div class="col-md-2">
+                <h4><b>News & Media</b></h4>
+               <a href="" style="text-decoration: none;">
+                <p>News<br>
+                  Press Releases<br>
+                  Media Kit<br>
+                  Events</p>
+               </a>
+            </div>
+            <div class="col-md-2">
+                <h4><b>Our World</b></h4>
+               <a href="" style="text-decoration: none;">
+                <p>Royal Enfield TV<br>
+                  Royal Enfield App<br>
+                  Royal Enfield Tripper<br>
+                  Royal Enfield Wingman<br>
+                  Royal Enfield Tripper Dash<br>
+                  Reown<br>
+                  Goa Garage Cafe<br>
+                  Custom World<br>
+                  News and Media<br>
+                  Since 1901<br>
+                  Wallpapers<br>
+                  Made In Madras</p>
+               </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

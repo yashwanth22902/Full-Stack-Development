@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>YASWANTH REDDY RAMIREDDY</h1>
+    <input type="type"  id="one">
+    <br>
+    <input type="button" value="convert" id="sp" onclick="Demo()">
+    <script>
+        function Demo() {
+            let val = document.getElementById('one').value
+            let val1 =val.toLowerCase()
+            let val2 = val.toUpperCase()
+
+            if (val == "") {
+                alert("Field should not be empty")
+            }
+            else if (val == val.toUpperCase()&&true) {
+                document.getElementById('one').value=val1
+            }
+            else if (val == val.toLowerCase()&&true) {
+                document.getElementById('one').value=val2
+            }
+            else {
+                alert("enter a character")
+            }
+        }
+    </script>
+</body>
+</html>

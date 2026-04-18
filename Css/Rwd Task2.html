@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container {
+            width: 600px;
+            height: 400px;
+            margin: auto;
+            border: 1px solid greenyellow;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-direction: row;
+        }
+        .one {
+            width: 200px;
+            height: 250px;
+            background-color: green;
+        }
+        @media screen and (max-width:700px) {
+            #container {
+                width: 350px;
+                margin: auto;
+                height: 550px;
+                border: 1px solid black;
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+                flex-direction: column;
+            }
+            .one {
+                width: 200px;
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="a">Lorem, ipsum dolor sit amet consectetur
+            adipisicing elit. Ex, assumenda nesciunt incidunt repellendus
+            similique sequi, tempore dignissimos reprehenderit quibusdam in quam,
+            laborum minus voluptatibus quae repudiandae cum accusantium eos placeat
+            veniam! Commodi odit, corrupti, recusandae ratione nostrum voluptatum
+            distinctio, laboriosam dolore
+            expedita assumenda cum nihil quaerat soluta consectetur enim fugit?</div>
+        <div class="a"><img src="nature.jpg" alt=""></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        option {
+            background-color: aqua;
+            color: red;
+            border-radius: 10px;
+            width: 250px;
+        }
+    </style>
+</head>
+
+<body>
+    <h3 id="one"></h3>
+    <select onchange="Demo()" id="course">
+        <option value="select city">select City</option>
+        <option value="Hyderabad">Hyderabad</option>
+        <option value="Banglore">Banglore</option>
+        <option value="Delhi">Delhi</option>
+        <option value="Chennai">Chennai</option>
+    </select>
+    <script>
+        function Demo() {
+            let x = document.getElementById('course').value
+            let hyd = ['golkonda', 'charminar']
+            let bnglr = ['mysore', 'electronic city']
+            let delhi = ['red fort', 'indian bhavan']
+            let chennai = ['marina beach', 'rameshwaram']
+            if (x == "Hyderabad") {
+                document.getElementById('one').innerHTML = 'you seleted'+" "+ hyd
+            }
+            else if (x == "Banglore") {
+                document.getElementById('one').innerHTML = 'you seleted' +" "+ bnglr
+            }
+            else if (x == "Delhi") {
+                document.getElementById('one').innerHTML = 'you seleted' +" "+ delhi
+            }
+            else if (x == "Chennai") {
+                document.getElementById('one').innerHTML = 'you seleted' +" "+ chennai
+            }
+            document.getElementById('one').innerHTML = "You selected " + "<span style='color:red'>" + x + "</span><br>" + places;
+        }
+
+    </script>
+</body>
+
+</html>

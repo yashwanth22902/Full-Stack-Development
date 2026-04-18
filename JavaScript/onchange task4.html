@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <div id="txt">YASWANTH REDDY RAMIREDDY</div>
+    <select  id="one" onchange="Demo()">
+        <option>select color</option>
+        <option value="red">red</option>
+        <option value="green">green</option>
+        <option value="blue">blue</option>
+    </select>
+    <script>
+        function Demo(){
+            let u=document.getElementById('one').value 
+            document.getElementById('txt').style.color=u
+        }
+    </script>
+</body>
+</html>

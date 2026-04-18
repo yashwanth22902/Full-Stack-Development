@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #one{
+          border: 2px solid red;
+          height: 300px;
+          width: 300px;
+          padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h1>CREATE ELEMENT</h1>
+     <div id="one"></div>
+    <script>
+        let x=document.createElement(prompt("enter a tag"))
+        // console.log(x)
+        let txt=document.createTextNode(prompt("enetr some content"))
+        // console.log(txt) 
+        x.appendChild(txt)
+        // // console.log(x)
+        // document.body.appendChild(x)
+         document.getElementById('one').appendChild(x)
+    </script>
+</body>
+</html>

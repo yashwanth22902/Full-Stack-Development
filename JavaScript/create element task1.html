@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            padding: 20px;
+            margin: 30px;
+            background-color: blueviolet;
+        }
+         p:nth-child(odd){
+            background-color: lightgreen;
+        }
+        p:nth-child(even){
+            background-color: blue;
+        } 
+    </style>
+</head>
+<body>
+    <input type="text"  id="input">
+    <br>
+    <button onclick="Demo()">Add The Content</button>
+    <script>
+        const Demo=()=>{
+            let y=document.getElementById('input').value 
+            let x=document.createElement('p')
+            let txt=document.createTextNode(y)
+            x.appendChild(txt)
+            document.body.appendChild(x)
+        }
+    </script>
+</body>
+</html>

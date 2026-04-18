@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        span {
+            background-color: black;
+            color: aqua;
+        }
+    </style>
+</head>
+
+<body>
+    <form id="mainform" name="mainform">
+        Python<input type="radio" value="python" name="course" onclick="Demo()">
+        Java<input type="radio" value="Java" name="course" onclick="Demo()">
+        Sql<input type="radio" value="sql" name="course" onclick="Demo()">
+        Javascript<input type="radio" value="javascript" name="course" onclick="Demo()">
+    </form>
+    <span id="result"></span>
+    <script>
+        function Demo() {
+            var val = document.getElementById('mainform').course.value.toUpperCase();
+            document.getElementById('result').innerHTML = "you selected" + "=" + val
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form id="yash" name="yash">
+        Male<input type="radio" name="gender" value="one" onclick="Demo()">
+        Female<input type="radio" name="gender" value="two" onclick="Demo()">
+    </form>
+    <img src="" id="photo">
+    <script>
+        function Demo() {
+            let val1 = document.getElementById('yash').gender.value
+            if (val1 == 'one') {
+                document.getElementById('photo').src = 'male.jpg'
+            }
+            else {
+                document.getElementById('photo').src = 'female.jpg' 
+            }
+        }
+    </script>
+</body>
+
+</html>

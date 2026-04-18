@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: green;
+            background-image: url(Images/bmi3.png);
+            background-repeat: repeat-y;
+            background-position: bottom center;
+            height: 650px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+ 
+        .s1 {
+            text-align: center;
+            background-color:green;
+            padding: 20px;
+            border-radius: 10px;
+           
+             width: 500px;
+   
+        }
+       .txt{
+        color: white;
+       }
+       h2{
+        color: white;
+       }
+       p{
+        color: white;
+       }
+       .button{
+        background-color: aliceblue;
+       }
+       .button:hover{
+        background-color: blueviolet;
+       }
+    </style>
+</head>
+<body>
+    <div class="s1">
+        <h2>BMI calculator</h2>
+        <p class="txt">height</p>
+        <input type="text" id="height">
+        <p class="txt">weight</p>
+        <input type="text" id="weight"><br>
+        <p id="result"></p>
+        <button class= "button" onclick="pallavi()">calculate</button>
+        <p>Please put in height[cm] and weight[kg]</p>
+    </div>
+    <script>
+    function pallavi(){
+        var h = document.getElementById('height').value;
+        var w = document.getElementById('weight').value;
+        let bmi = w/(h*h)
+        document.getElementById("result").innerHTML = "Your BMI is: " + bmi;
+ 
+        if(bmi <= 18.5) {
+            document.getElementById("result").innerHTML += "<br>Underweight";
+        } else if(bmi <= 25) {
+            document.getElementById("result").innerHTML += "<br>Normal weight";
+        } else if(bmi <= 30) {
+            document.getElementById("result").innerHTML += "<br>Overweight";
+        } else {
+            document.getElementById("result").innerHTML += "<br>Obesity";
+        }
+    }
+   </script>
+</body>
+</html>

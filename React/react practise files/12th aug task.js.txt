@@ -1,0 +1,27 @@
+import ReactDom from 'react-dom/client'
+const root=ReactDom.createRoot(document.getElementById('root'));
+root.render(
+//      <>
+//      <h1>Welcome to React</h1>
+//      <h2>Javascript Bootstrap Css Html Complted</h2>
+//    <hr/>
+//    <input type='text'/>
+//     </>
+    // [
+    //     <h1>Hello world</h1>,
+    //     <h2>Hiiiiiiiiiii</h2>,
+    //     <p>H111111111111111111111111111111111111111111</p>
+    // ]
+    <>
+    <h1>React</h1>
+    <hr/>
+    <h2>Single page application:</h2>
+    <h3>React is a JavaScript library for building user interfaces. React is used to build single-page applications. React allows us to create reusable UI components. Start learning React now . Learning by Examples. Our "Show React" tool makes it easy to demonstrate React. It shows both the code and the result. </h3>
+    <ol>
+        <li>JavaScript</li>
+        <li>Css</li>
+        <li>React</li>
+    </ol>
+    <hr/>
+    </>
+);

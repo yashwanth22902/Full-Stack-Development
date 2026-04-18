@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+<body>
+    <center>
+    <table border="2px">
+        <tr>
+            <td>Name</td>
+            <td>Age</td>
+            <td>Eligibility</td>
+        </tr>
+        <tr>
+            <td id="one"></td>
+            <td id="two"></td>
+            <td id="three"></td>
+        </tr>
+    </center>
+        <script>
+            let a = prompt("Enter Your Name")
+            let b = prompt("Enter Your Age")
+            document.getElementById('one').innerHTML = a
+            document.getElementById('two').innerHTML = b
+            if (b <= 18) {
+                document.getElementById('three').innerHTML = 'your are not eligible'
+            } else {
+                document.getElementById('three').innerHTML = 'your are eligible'
+            }
+        </script>
+        </table>
+</body>
+</html>

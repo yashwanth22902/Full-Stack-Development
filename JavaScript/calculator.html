@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 100%;
+            height: 100vh;
+            background: #e3f9ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* background-image: url(calculator.jpg);
+            background-repeat: no-repeat;
+            background-size: cover; */
+        }
+        .calculator{
+            background: #3a4452;  
+             /* background: whitesmoke; */
+            color: black;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .container form input{
+            border: 0px;
+            width: 60px;
+            height: 60px;
+            border-radius: 10px;
+            color: white;
+            box-shadow: 5px 5px 5px rgb(255,255,255,0.1) ;
+            background: rgba(0, 0, 0, 0.1); ;
+            font-size: 30px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        #screen{
+            width: 300px;
+        }
+        #one{
+            width: 150px;
+            /* background-color: green; */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+           <form>
+            <div>
+                <input type="text"  id="screen" >
+            </div>
+            <div>
+                <input type="reset" value="AC">
+                <input type="button" value="DE" onclick="del('DE')">
+                <input type="button" value="." onclick="Demo('.')">
+                <input type="button" value="/" onclick="Demo('/')">
+            </div>
+            <div>
+                <input type="button" value="7" onclick="Demo(7)">
+                <input type="button" value="8" onclick="Demo(8)">
+                <input type="button" value="9" onclick="Demo('9')">
+                <input type="button" value="*" onclick="Demo('*')">
+            </div>
+            <div>
+                <input type="button" value="4" onclick="Demo(4)">
+                <input type="button" value="5" onclick="Demo(5)">
+                <input type="button" value="6" onclick="Demo(6)">
+                <input type="button" value="-" onclick="Demo('-')">
+            </div>
+            <div>
+                <input type="button" value="1" onclick="Demo(1)">
+                <input type="button" value="2" onclick="Demo(2)">
+                <input type="button" value="3" onclick="Demo(3)">
+                <input type="button" value="+" onclick="Demo('+')">
+            </div>
+            <div>
+                <input type="button" value="0" onclick="Demo(0)">
+                <input type="button" value="%" onclick="Demo('%')">
+                <input type="button" value="=" onclick="Demo1('=')" id="one">
+            </div>
+            </div>
+           </form>
+        </div>
+    </div>
+    <script>
+        function Demo(num){
+            document.getElementById('screen').value+=num
+        }
+        function Demo1(){
+            document.getElementById('screen').value=eval(document.getElementById('screen').value)
+        }
+        function del(){
+            let x=document.getElementById('screen').value 
+            document.getElementById('screen').value=x.slice(0,-1)
+        }
+    </script>
+</body>
+</html>

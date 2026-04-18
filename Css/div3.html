@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            border-radius: 50%;
+            margin:auto;
+            transition: border-radius 2s  background-color 2s;
+            transition: all 2s;
+            background-image: url(nature.jpg);
+            transform: skew(40deg);
+            
+        }
+        button{
+            width: 100px;
+            padding: 10px 30px;
+            background-color: yellowgreen;
+            border-radius: 20px;
+        }
+        .box:hover{
+              border-radius: 0px;
+              background-color: yellow;
+              background-image: url(Gym.jpg);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+    <button>Click</button>
+</body>
+</html>

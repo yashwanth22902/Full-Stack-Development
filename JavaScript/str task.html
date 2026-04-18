@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            color: palevioletred;
+            background-color: aqua;
+            box-shadow: 1px 4px 8px yellow;
+            font-style: oblique;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+    </style>
+</head>
+<body>
+<marquee behavior="" direction="up"><h1 id="one"></h1></marquee>
+    <script>
+        let str=prompt("enter name")
+        let x=(str.length)
+        if(x<100){
+           document.getElementById('one').innerHTML=str
+        }
+        else{
+            document.write("to long it is")
+        }
+        
+    </script>
+</body>
+</html>

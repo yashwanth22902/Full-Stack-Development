@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <table border="1px">
+        <tr>
+            <td>Salary</td>
+            <td>Tax Amount</td>
+            <td>Take Home Salary</td>
+        </tr>
+        <tr>
+             <td id="one"></td>
+            <td id="two"></td>
+            <td id="three"></td>
+
+        </tr>
+    </table>
+    <script>
+        let salary=prompt('enter a salary')
+        document.getElementById('one').innerHTML=salary
+        // tax percentage
+        let one=salary*5/100
+        let two=salary*8/100
+        let three = salary*10/100 
+        //   take home salary
+         let tax1=salary-one
+         let tax2=salary-two
+         let tax3=salary-three
+        // condition
+
+        if(salary>30000 && salary<=40000){
+           document.getElementById('two').innerHTML=one
+             document.getElementById('three').innerHTML=tax1
+         } else if(salary>40000 && salary<=50000){
+             document.getElementById('two').innerHTML=two
+             document.getElementById('three').innerHTML=tax2
+         } else {
+             document.getElementById('two').innerHTML=three
+            document.getElementById('three').innerHTML=tax3
+         }
+     </script>
+</body>
+</html>

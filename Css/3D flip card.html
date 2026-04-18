@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card:hover.card-sidefront{
+            transform: rotateY(180deg);
+        }
+        .card:hover.card-sideback{
+            transform: rotateY(0deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="card" style="border: 2px solid green; width: 200px; height: 300px; background-color: red;">
+        <div class="card-sidefront">
+            <div>Front Side</div>
+        </div>
+        <div class="card-side`back">
+            <div>Back side</div>
+        </div>
+    </div>
+</body>
+</html>
